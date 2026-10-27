@@ -1,0 +1,14 @@
+Right. Statement of Hazel Rutter regarding a fire in her childhood home. Original statement given August 9th, 1992. Audio recording by Jonathan Sims, The Archivist. Statement begins.
+
+Hello, John.
+
+Apologies for the deception, but I wanted to make sure you started reading, so I thought it best not to announce myself.
+
+I’m assuming you’re alone; you always did prefer to read your statements in private. I wouldn’t try too hard to stop reading; there’s every likelihood you’ll just hurt yourself. So just listen.
+
+Now, shall we turn the page and try again?
+
+Statement of Jonah Magnus regarding Jonathan Sims, The Archivist.
+
+Statement begins.
+
